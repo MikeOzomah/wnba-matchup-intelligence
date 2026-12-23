@@ -46,10 +46,10 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260502_TOR_MIN,"Saturday, May 02, 2026",preseason,Minnesota Lynx,Toronto Tempo,Jaylyn Sherrod,G,6,0-0,0-0,0-2,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,,999.0
 20260502_TOR_MIN,"Saturday, May 02, 2026",preseason,Minnesota Lynx,Toronto Tempo,Saylor Poffenbarger,G,15,0-1,0-1,0-0,1.0,1.0,2.0,0.0,0.0,0.0,0.0,1.0,0.0,8.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,,0.0
 20260502_TOR_MIN,"Saturday, May 02, 2026",preseason,Minnesota Lynx,Toronto Tempo,Eliska Joklova,G,18,2-3,1-1,2-3,1.0,1.0,2.0,1.0,0.0,0.0,4.0,4.0,7.0,8.0,2.0,3.0,1.0,1.0,2.0,3.0,1.6666666666666667,0.5,0.25
-20260502_TOR_MIN,"Saturday, May 02, 2026",preseason,Minnesota Lynx,Toronto Tempo,Aubrey Griffin,F,,,,,,,,,,,,,,,,,,,,,,,
 20260502_TOR_MIN,"Saturday, May 02, 2026",preseason,Minnesota Lynx,Toronto Tempo,Jade Masogayo,F,,,,,,,,,,,,,,,,,,,,,,,
 20260502_TOR_MIN,"Saturday, May 02, 2026",preseason,Minnesota Lynx,Toronto Tempo,Reigan Richardson,G,,,,,,,,,,,,,,,,,,,,,,,
 20260502_TOR_MIN,"Saturday, May 02, 2026",preseason,Minnesota Lynx,Toronto Tempo,Lani White,G,,,,,,,,,,,,,,,,,,,,,,,
+20260502_TOR_MIN,"Saturday, May 02, 2026",preseason,Minnesota Lynx,Toronto Tempo,Aubrey Griffin,,,,,,,,,,,,,,,,,,,,,,,,
 20260502_NIGER_IND,"Saturday, May 02, 2026",preseason,Indiana Fever,NIGERIA,Monique Billings,F,6,3-3,1-1,0-0,0.0,2.0,2.0,0.0,1.0,0.0,1.0,1.0,7.0,8.0,3.0,3.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0
 20260502_NIGER_IND,"Saturday, May 02, 2026",preseason,Indiana Fever,NIGERIA,Aliyah Boston,C,10,2-3,0-0,0-0,1.0,0.0,1.0,6.0,0.0,1.0,1.0,1.0,4.0,21.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,3.0,6.0
 20260502_NIGER_IND,"Saturday, May 02, 2026",preseason,Indiana Fever,NIGERIA,Kelsey Mitchell,G,14,6-9,3-3,2-2,0.0,2.0,2.0,2.0,2.0,0.0,1.0,1.0,17.0,28.0,6.0,9.0,3.0,3.0,2.0,2.0,1.2222222222222223,0.3333333333333333,2.0
@@ -81,7 +81,6 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Allisha Gray,G,10,1-3,0-1,1-2,0.0,1.0,1.0,0.0,1.0,0.0,2.0,1.0,3.0,3.0,1.0,3.0,0.0,1.0,1.0,2.0,0.3333333333333333,0.0,0.0
 20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Jordin Canada,G,9,1-3,1-2,0-1,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,3.0,-4.0,1.0,3.0,1.0,2.0,0.0,1.0,1.0,1.0,1.0
 20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Rhyne Howard,G,13,0-5,0-5,2-2,0.0,0.0,0.0,3.0,1.0,0.0,0.0,0.0,2.0,-6.0,0.0,5.0,0.0,5.0,2.0,2.0,0.4,,999.0
-20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Stephanie Jones,F,20,0-2,0-1,3-4,2.0,4.0,6.0,1.0,0.0,0.0,2.0,4.0,3.0,-12.0,0.0,2.0,0.0,1.0,3.0,4.0,1.5,,0.5
 20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Taylor Thierry,F,13,2-5,2-4,1-2,1.0,3.0,4.0,1.0,0.0,0.0,1.0,3.0,7.0,-10.0,2.0,5.0,2.0,4.0,1.0,2.0,1.4,0.5,1.0
 20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Sika Kone,F,11,2-4,0-1,0-0,1.0,1.0,2.0,0.0,0.0,0.0,0.0,1.0,4.0,1.0,2.0,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
 20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Madina Okot,C,21,3-6,1-3,2-4,2.0,4.0,6.0,1.0,1.0,2.0,5.0,3.0,9.0,3.0,3.0,6.0,1.0,3.0,2.0,4.0,0.8333333333333334,0.3333333333333333,0.2
@@ -90,6 +89,7 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Holly Winterburn,G,22,4-9,0-5,4-4,0.0,2.0,2.0,2.0,2.0,0.0,2.0,2.0,12.0,-5.0,4.0,9.0,0.0,5.0,4.0,4.0,0.4444444444444444,0.5,1.0
 20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Indya Nivar,G,14,1-3,0-1,2-2,1.0,1.0,2.0,0.0,0.0,0.0,2.0,3.0,4.0,3.0,1.0,3.0,0.0,1.0,2.0,2.0,0.6666666666666666,0.0,0.0
 20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Isobel Borlase,G,14,1-4,0-2,0-0,0.0,1.0,1.0,2.0,2.0,1.0,1.0,0.0,2.0,-7.0,1.0,4.0,0.0,2.0,0.0,0.0,0.0,2.0,2.0
+20260503_WSH_ATL,"Sunday, May 03, 2026",preseason,Atlanta Dream,Washington Mystics,Stephanie Jones,,20,0-2,0-1,3-4,2.0,4.0,6.0,1.0,0.0,0.0,2.0,4.0,3.0,-12.0,0.0,2.0,0.0,1.0,3.0,4.0,1.5,,0.5
 20260503_NY_CON,"Sunday, May 03, 2026",preseason,New York Liberty,Connecticut Sun,Breanna Stewart,F,18,2-6,0-1,0-0,0.0,6.0,6.0,2.0,0.0,0.0,1.0,0.0,4.0,-2.0,2.0,6.0,0.0,1.0,0.0,0.0,0.0,1.0,2.0
 20260503_NY_CON,"Sunday, May 03, 2026",preseason,New York Liberty,Connecticut Sun,Jonquel Jones,C,21,4-8,3-6,4-4,0.0,5.0,5.0,0.0,1.0,3.0,0.0,0.0,15.0,10.0,4.0,8.0,3.0,6.0,4.0,4.0,1.625,0.0,0.0
 20260503_NY_CON,"Sunday, May 03, 2026",preseason,New York Liberty,Connecticut Sun,Rebekah Gardner,G,23,0-2,0-0,6-6,2.0,5.0,7.0,1.0,0.0,0.0,0.0,1.0,6.0,7.0,0.0,2.0,0.0,0.0,6.0,6.0,3.0,,999.0
@@ -181,9 +181,9 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260503_LA_POR,"Sunday, May 03, 2026",preseason,Portland Fire,Los Angeles Sparks,Emily Engstler,F,,,,,,,,,,,,,,,,,,,,,,,
 20260503_LA_POR,"Sunday, May 03, 2026",preseason,Portland Fire,Los Angeles Sparks,Megan DiLeo,C,,,,,,,,,,,,,,,,,,,,,,,
 20260503_LA_POR,"Sunday, May 03, 2026",preseason,Portland Fire,Los Angeles Sparks,Karlie Samuelson,G,,,,,,,,,,,,,,,,,,,,,,,
-20260503_LA_POR,"Sunday, May 03, 2026",preseason,Portland Fire,Los Angeles Sparks,Sug Sutton,G,,,,,,,,,,,,,,,,,,,,,,,
 20260503_LA_POR,"Sunday, May 03, 2026",preseason,Portland Fire,Los Angeles Sparks,Sarah Ashlee Barker,G,,,,,,,,,,,,,,,,,,,,,,,
 20260503_LA_POR,"Sunday, May 03, 2026",preseason,Portland Fire,Los Angeles Sparks,Teja Oblak,G,,,,,,,,,,,,,,,,,,,,,,,
+20260503_LA_POR,"Sunday, May 03, 2026",preseason,Portland Fire,Los Angeles Sparks,Sug Sutton,,,,,,,,,,,,,,,,,,,,,,,,
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,Connecticut Sun,New York Liberty,Diamond Miller,F,25,6-16,1-6,3-5,1.0,2.0,3.0,1.0,2.0,0.0,2.0,3.0,16.0,-15.0,6.0,16.0,1.0,6.0,3.0,5.0,0.375,0.16666666666666666,0.5
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,Connecticut Sun,New York Liberty,Aneesah Morrow,F,24,7-15,1-5,0-0,3.0,3.0,6.0,0.0,1.0,0.0,5.0,5.0,15.0,-15.0,7.0,15.0,1.0,5.0,0.0,0.0,0.2,0.0,0.0
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,Connecticut Sun,New York Liberty,Brittney Griner,C,27,6-11,0-1,1-1,3.0,3.0,6.0,2.0,0.0,0.0,2.0,2.0,13.0,-21.0,6.0,11.0,0.0,1.0,1.0,1.0,0.09090909090909091,0.3333333333333333,1.0
@@ -202,10 +202,10 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Betnijah Laney-Hamilton,G,28,4-7,0-3,4-4,0.0,2.0,2.0,4.0,0.0,0.0,2.0,0.0,12.0,15.0,4.0,7.0,0.0,3.0,4.0,4.0,0.5714285714285714,1.0,2.0
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Marine Johannes,G,28,6-13,5-9,0-0,2.0,3.0,5.0,3.0,3.0,0.0,1.0,2.0,17.0,17.0,6.0,13.0,5.0,9.0,0.0,0.0,1.1538461538461537,0.5,3.0
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Pauline Astier,G,20,2-4,0-0,1-3,1.0,1.0,2.0,4.0,1.0,0.0,0.0,4.0,5.0,4.0,2.0,4.0,0.0,0.0,1.0,3.0,0.25,2.0,999.0
-20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Aubrey Griffin,F,5,1-1,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,6.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Han Xu,C,22,3-8,2-6,0-0,0.0,2.0,2.0,1.0,0.0,1.0,1.0,2.0,8.0,25.0,3.0,8.0,2.0,6.0,0.0,0.0,0.75,0.3333333333333333,1.0
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Rebekah Gardner,G,22,3-6,0-1,3-4,2.0,2.0,4.0,0.0,1.0,0.0,2.0,5.0,9.0,26.0,3.0,6.0,0.0,1.0,3.0,4.0,0.5,0.0,0.0
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Julie Vanloo,G,22,3-4,2-3,4-4,1.0,6.0,7.0,11.0,1.0,0.0,3.0,2.0,12.0,31.0,3.0,4.0,2.0,3.0,4.0,4.0,2.5,3.6666666666666665,3.667
+20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Aubrey Griffin,,5,1-1,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,6.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Satou Sabally,F,,,,,,,,,,,,,,,,,,,,,,,
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Rebecca Allen,G,,,,,,,,,,,,,,,,,,,,,,,
 20260508_CON_NY,"Friday, May 08, 2026",regular_season,New York Liberty,Connecticut Sun,Sabrina Ionescu,G,,,,,,,,,,,,,,,,,,,,,,,
@@ -322,8 +322,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260510_ATL_MIN,"Sunday, May 10, 2026",regular_season,Minnesota Lynx,Atlanta Dream,Antonia Delaere,F,14,1-2,0-1,0-0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,2.0,2.0,6.0,1.0,2.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
 20260510_ATL_MIN,"Sunday, May 10, 2026",regular_season,Minnesota Lynx,Atlanta Dream,Anastasiia Olairi Kosu,F,6,2-4,0-0,0-0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1.0,4.0,6.0,2.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 20260510_ATL_MIN,"Sunday, May 10, 2026",regular_season,Minnesota Lynx,Atlanta Dream,Emma Cechova,F,19,5-5,0-0,2-4,1.0,2.0,3.0,0.0,0.0,1.0,2.0,6.0,12.0,1.0,5.0,5.0,0.0,0.0,2.0,4.0,0.4,0.0,0.0
-20260510_ATL_MIN,"Sunday, May 10, 2026",regular_season,Minnesota Lynx,Atlanta Dream,Emese Hof,,4,1-2,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,-4.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 20260510_ATL_MIN,"Sunday, May 10, 2026",regular_season,Minnesota Lynx,Atlanta Dream,Maya Caldwell,G,8,2-2,1-1,1-1,1.0,1.0,2.0,0.0,0.0,0.0,1.0,2.0,6.0,5.0,2.0,2.0,1.0,1.0,1.0,1.0,2.0,0.0,0.0
+20260510_ATL_MIN,"Sunday, May 10, 2026",regular_season,Minnesota Lynx,Atlanta Dream,Emese Hof,,4,1-2,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,-4.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 20260510_ATL_MIN,"Sunday, May 10, 2026",regular_season,Minnesota Lynx,Atlanta Dream,Napheesa Collier,F,,,,,,,,,,,,,,,,,,,,,,,
 20260510_ATL_MIN,"Sunday, May 10, 2026",regular_season,Minnesota Lynx,Atlanta Dream,Dorka Juhasz,F,,,,,,,,,,,,,,,,,,,,,,,
 20260510_ATL_MIN,"Sunday, May 10, 2026",regular_season,Minnesota Lynx,Atlanta Dream,Eliska Joklova,G,,,,,,,,,,,,,,,,,,,,,,,
@@ -379,10 +379,10 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Betnijah Laney-Hamilton,G,25,0-0,0-0,3-4,1.0,1.0,2.0,0.0,0.0,1.0,0.0,2.0,3.0,12.0,0.0,0.0,0.0,0.0,3.0,4.0,,,0.0
 20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Marine Johannes,G,37,8-15,6-13,3-5,1.0,0.0,1.0,2.0,2.0,0.0,3.0,3.0,25.0,10.0,8.0,15.0,6.0,13.0,3.0,5.0,1.4,0.25,0.667
 20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Pauline Astier,G,35,6-10,0-2,6-7,1.0,4.0,5.0,7.0,2.0,0.0,2.0,5.0,18.0,-1.0,6.0,10.0,0.0,2.0,6.0,7.0,0.6,1.1666666666666667,3.5
-20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Aubrey Griffin,F,0,0-0,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Han Xu,C,26,2-5,0-2,0-0,1.0,4.0,5.0,0.0,1.0,1.0,0.0,6.0,4.0,-11.0,2.0,5.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
 20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Rebekah Gardner,G,25,4-5,0-1,1-1,1.0,2.0,3.0,2.0,0.0,0.0,1.0,1.0,9.0,-5.0,4.0,5.0,0.0,1.0,1.0,1.0,0.2,0.5,2.0
 20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Julie Vanloo,G,13,1-3,1-3,0-0,0.0,1.0,1.0,2.0,0.0,0.0,2.0,3.0,3.0,0.0,1.0,3.0,1.0,3.0,0.0,0.0,1.0,2.0,1.0
+20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Aubrey Griffin,,0,0-0,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Satou Sabally,F,,,,,,,,,,,,,,,,,,,,,,,
 20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Rebecca Allen,G,,,,,,,,,,,,,,,,,,,,,,,
 20260510_NY_WSH,"Sunday, May 10, 2026",regular_season,New York Liberty,Washington Mystics,Sabrina Ionescu,G,,,,,,,,,,,,,,,,,,,,,,,
@@ -496,10 +496,10 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,New York Liberty,Portland Fire,Betnijah Laney-Hamilton,G,25,3-7,2-6,2-2,0.0,3.0,3.0,3.0,0.0,0.0,4.0,1.0,10.0,-11.0,3.0,7.0,2.0,6.0,2.0,2.0,1.1428571428571428,1.0,0.75
 20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,New York Liberty,Portland Fire,Marine Johannes,G,33,6-11,3-7,3-3,2.0,2.0,4.0,4.0,2.0,0.0,2.0,1.0,18.0,-4.0,6.0,11.0,3.0,7.0,3.0,3.0,1.0909090909090908,0.6666666666666666,2.0
 20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,New York Liberty,Portland Fire,Pauline Astier,G,30,10-14,2-3,2-3,3.0,2.0,5.0,3.0,2.0,0.0,5.0,3.0,24.0,-2.0,10.0,14.0,2.0,3.0,2.0,3.0,0.5714285714285714,0.3,0.6
-20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,New York Liberty,Portland Fire,Aubrey Griffin,F,0,0-0,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,New York Liberty,Portland Fire,Han Xu,C,6,0-1,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,0.0
 20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,New York Liberty,Portland Fire,Rebekah Gardner,G,22,3-4,2-3,0-0,1.0,1.0,2.0,4.0,0.0,0.0,0.0,1.0,8.0,11.0,3.0,4.0,2.0,3.0,0.0,0.0,1.5,1.3333333333333333,999.0
 20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,New York Liberty,Portland Fire,Julie Vanloo,G,12,1-2,1-1,0-0,0.0,0.0,0.0,2.0,0.0,0.0,1.0,2.0,3.0,3.0,1.0,2.0,1.0,1.0,0.0,0.0,1.5,2.0,2.0
+20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,New York Liberty,Portland Fire,Aubrey Griffin,,0,0-0,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,Portland Fire,New York Liberty,Bridget Carleton,F,33,9-16,5-11,3-3,0.0,1.0,1.0,0.0,4.0,0.0,0.0,2.0,26.0,12.0,9.0,16.0,5.0,11.0,3.0,3.0,1.125,0.0,0.0
 20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,Portland Fire,New York Liberty,Emily Engstler,F,24,2-3,2-3,0-0,0.0,3.0,3.0,1.0,2.0,3.0,3.0,3.0,6.0,-1.0,2.0,3.0,2.0,3.0,0.0,0.0,2.0,0.5,0.333
 20260513_NY_POR,"Wednesday, May 13, 2026",regular_season,Portland Fire,New York Liberty,Nyadiew Puoch,F,22,0-5,0-2,0-0,2.0,1.0,3.0,0.0,0.0,0.0,1.0,4.0,0.0,2.0,0.0,5.0,0.0,2.0,0.0,0.0,0.0,,0.0
@@ -639,7 +639,7 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260515_NY_POR,"Friday, May 15, 2026",regular_season,New York Liberty,Portland Fire,Rebekah Gardner,G,20,4-7,2-4,4-4,1.0,4.0,5.0,5.0,0.0,0.0,1.0,1.0,14.0,5.0,4.0,7.0,2.0,4.0,4.0,4.0,1.4285714285714286,1.25,5.0
 20260515_NY_POR,"Friday, May 15, 2026",regular_season,New York Liberty,Portland Fire,Julie Vanloo,G,18,3-5,3-5,0-0,0.0,0.0,0.0,4.0,1.0,0.0,2.0,1.0,9.0,2.0,3.0,5.0,3.0,5.0,0.0,0.0,1.8,1.3333333333333333,2.0
 20260515_NY_POR,"Friday, May 15, 2026",regular_season,New York Liberty,Portland Fire,Rebecca Allen,G,14,1-3,1-2,0-0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,2.0,3.0,-11.0,1.0,3.0,1.0,2.0,0.0,0.0,1.0,1.0,999.0
-20260515_NY_POR,"Friday, May 15, 2026",regular_season,New York Liberty,Portland Fire,Aubrey Griffin,F,2,0-0,0-0,0-0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
+20260515_NY_POR,"Friday, May 15, 2026",regular_season,New York Liberty,Portland Fire,Aubrey Griffin,,2,0-0,0-0,0-0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,-2.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 20260515_NY_POR,"Friday, May 15, 2026",regular_season,Portland Fire,New York Liberty,Bridget Carleton,F,25,4-11,2-6,1-1,2.0,3.0,5.0,2.0,1.0,0.0,1.0,2.0,11.0,-31.0,4.0,11.0,2.0,6.0,1.0,1.0,0.6363636363636364,0.5,2.0
 20260515_NY_POR,"Friday, May 15, 2026",regular_season,Portland Fire,New York Liberty,Kamiah Smalls,F,16,1-3,0-2,0-0,0.0,0.0,0.0,4.0,0.0,0.0,2.0,1.0,2.0,-7.0,1.0,3.0,0.0,2.0,0.0,0.0,0.0,4.0,2.0
 20260515_NY_POR,"Friday, May 15, 2026",regular_season,Portland Fire,New York Liberty,Emily Engstler,F,19,4-7,2-3,1-2,1.0,3.0,4.0,0.0,0.0,1.0,1.0,1.0,11.0,-9.0,4.0,7.0,2.0,3.0,1.0,2.0,1.0,0.0,0.0
@@ -812,9 +812,9 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Olivia Miles,G,35,4-10,1-4,4-4,1.0,5.0,6.0,2.0,4.0,1.0,4.0,4.0,13.0,1.0,4.0,10.0,1.0,4.0,4.0,4.0,0.7,0.5,0.5
 20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Antonia Delaere,F,6,0-0,0-0,0-0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,-9.0,0.0,0.0,0.0,0.0,0.0,0.0,,,999.0
 20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Anastasiia Olairi Kosu,F,6,1-1,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Emese Hof,,11,1-3,0-0,1-2,1.0,2.0,3.0,2.0,0.0,0.0,2.0,2.0,3.0,-10.0,1.0,3.0,0.0,0.0,1.0,2.0,0.3333333333333333,2.0,1.0
 20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Maya Caldwell,G,16,2-4,1-2,0-0,0.0,2.0,2.0,2.0,0.0,1.0,0.0,0.0,5.0,-5.0,2.0,4.0,1.0,2.0,0.0,0.0,0.75,1.0,999.0
 20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Eliska Joklova,G,2,0-0,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
+20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Emese Hof,,11,1-3,0-0,1-2,1.0,2.0,3.0,2.0,0.0,0.0,2.0,2.0,3.0,-10.0,1.0,3.0,0.0,0.0,1.0,2.0,0.3333333333333333,2.0,1.0
 20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Napheesa Collier,F,,,,,,,,,,,,,,,,,,,,,,,
 20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Dorka Juhasz,F,,,,,,,,,,,,,,,,,,,,,,,
 20260517_CHI_MIN,"Sunday, May 17, 2026",regular_season,Minnesota Lynx,Chicago Sky,Emma Cechova,F,,,,,,,,,,,,,,,,,,,,,,,
@@ -878,7 +878,7 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260519_CON_POR,"Tuesday, May 19, 2026",regular_season,Portland Fire,Connecticut Sun,Emily Engstler,F,28,4-7,2-3,5-5,1.0,2.0,3.0,2.0,2.0,1.0,2.0,3.0,15.0,6.0,4.0,7.0,2.0,3.0,5.0,5.0,1.5714285714285714,0.5,1.0
 20260519_CON_POR,"Tuesday, May 19, 2026",regular_season,Portland Fire,Connecticut Sun,Nyadiew Puoch,F,21,4-8,0-2,2-2,1.0,3.0,4.0,0.0,1.0,0.0,1.0,2.0,10.0,-7.0,4.0,8.0,0.0,2.0,2.0,2.0,0.25,0.0,0.0
 20260519_CON_POR,"Tuesday, May 19, 2026",regular_season,Portland Fire,Connecticut Sun,Luisa Geiselsoder,C,25,1-5,0-2,0-0,0.0,2.0,2.0,4.0,0.0,0.0,2.0,4.0,2.0,19.0,1.0,5.0,0.0,2.0,0.0,0.0,0.0,4.0,2.0
-20260519_CON_POR,"Tuesday, May 19, 2026",regular_season,Portland Fire,Connecticut Sun,Sug Sutton,G,25,4-10,1-2,3-4,1.0,0.0,1.0,5.0,1.0,0.0,2.0,1.0,12.0,10.0,4.0,10.0,1.0,2.0,3.0,4.0,0.6,1.25,2.5
+20260519_CON_POR,"Tuesday, May 19, 2026",regular_season,Portland Fire,Connecticut Sun,Sug Sutton,,25,4-10,1-2,3-4,1.0,0.0,1.0,5.0,1.0,0.0,2.0,1.0,12.0,10.0,4.0,10.0,1.0,2.0,3.0,4.0,0.6,1.25,2.5
 20260519_CON_POR,"Tuesday, May 19, 2026",regular_season,Portland Fire,Connecticut Sun,Megan DiLeo,C,8,1-2,0-1,1-1,0.0,2.0,2.0,1.0,0.0,0.0,0.0,1.0,3.0,-7.0,1.0,2.0,0.0,1.0,1.0,1.0,0.5,1.0,999.0
 20260519_CON_POR,"Tuesday, May 19, 2026",regular_season,Portland Fire,Connecticut Sun,Serah Williams,C,12,1-1,0-0,1-4,1.0,4.0,5.0,0.0,0.0,1.0,0.0,3.0,3.0,-14.0,1.0,1.0,0.0,0.0,1.0,4.0,1.0,0.0,0.0
 20260519_CON_POR,"Tuesday, May 19, 2026",regular_season,Portland Fire,Connecticut Sun,Holly Winterburn,G,15,1-4,0-2,0-0,0.0,1.0,1.0,4.0,1.0,0.0,1.0,2.0,2.0,-8.0,1.0,4.0,0.0,2.0,0.0,0.0,0.0,4.0,4.0
@@ -914,7 +914,7 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260520_POR_IND,"Wednesday, May 20, 2026",regular_season,Portland Fire,Indiana Fever,Emily Engstler,F,21,2-10,1-3,0-0,0.0,2.0,2.0,0.0,0.0,0.0,1.0,2.0,5.0,-27.0,2.0,10.0,1.0,3.0,0.0,0.0,0.3,0.0,0.0
 20260520_POR_IND,"Wednesday, May 20, 2026",regular_season,Portland Fire,Indiana Fever,Nyadiew Puoch,F,20,0-1,0-0,0-0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,2.0,0.0,-21.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,0.0
 20260520_POR_IND,"Wednesday, May 20, 2026",regular_season,Portland Fire,Indiana Fever,Luisa Geiselsoder,C,22,1-3,0-1,2-2,0.0,1.0,1.0,1.0,0.0,0.0,2.0,5.0,4.0,-16.0,1.0,3.0,0.0,1.0,2.0,2.0,0.6666666666666666,1.0,0.5
-20260520_POR_IND,"Wednesday, May 20, 2026",regular_season,Portland Fire,Indiana Fever,Sug Sutton,G,24,6-8,0-1,2-2,0.0,1.0,1.0,4.0,1.0,0.0,3.0,1.0,14.0,-9.0,6.0,8.0,0.0,1.0,2.0,2.0,0.25,0.6666666666666666,1.333
+20260520_POR_IND,"Wednesday, May 20, 2026",regular_season,Portland Fire,Indiana Fever,Sug Sutton,,24,6-8,0-1,2-2,0.0,1.0,1.0,4.0,1.0,0.0,3.0,1.0,14.0,-9.0,6.0,8.0,0.0,1.0,2.0,2.0,0.25,0.6666666666666666,1.333
 20260520_POR_IND,"Wednesday, May 20, 2026",regular_season,Portland Fire,Indiana Fever,Megan DiLeo,C,18,2-5,0-2,0-0,1.0,5.0,6.0,0.0,1.0,2.0,0.0,4.0,4.0,-1.0,2.0,5.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
 20260520_POR_IND,"Wednesday, May 20, 2026",regular_season,Portland Fire,Indiana Fever,Serah Williams,C,17,3-5,0-0,0-1,0.0,2.0,2.0,0.0,1.0,0.0,0.0,1.0,6.0,10.0,3.0,5.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
 20260520_POR_IND,"Wednesday, May 20, 2026",regular_season,Portland Fire,Indiana Fever,Holly Winterburn,G,8,1-2,0-1,2-2,0.0,2.0,2.0,1.0,0.0,0.0,1.0,2.0,4.0,4.0,1.0,2.0,0.0,1.0,2.0,2.0,1.0,1.0,1.0
@@ -1142,8 +1142,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260523_MIN_CHI,"Saturday, May 23, 2026",regular_season,Minnesota Lynx,Chicago Sky,Olivia Miles,G,33,4-14,0-2,6-7,1.0,8.0,9.0,5.0,2.0,0.0,5.0,3.0,14.0,8.0,4.0,14.0,0.0,2.0,6.0,7.0,0.42857142857142855,1.25,1.0
 20260523_MIN_CHI,"Saturday, May 23, 2026",regular_season,Minnesota Lynx,Chicago Sky,Liatu King,F,10,0-1,0-0,0-2,1.0,3.0,4.0,0.0,1.0,3.0,2.0,3.0,0.0,-6.0,0.0,1.0,0.0,0.0,0.0,2.0,0.0,,0.0
 20260523_MIN_CHI,"Saturday, May 23, 2026",regular_season,Minnesota Lynx,Chicago Sky,Antonia Delaere,F,11,1-3,1-1,0-0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,6.0,1.0,3.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0
-20260523_MIN_CHI,"Saturday, May 23, 2026",regular_season,Minnesota Lynx,Chicago Sky,Emese Hof,,6,1-1,0-0,0-0,1.0,1.0,2.0,0.0,0.0,0.0,2.0,3.0,2.0,-4.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 20260523_MIN_CHI,"Saturday, May 23, 2026",regular_season,Minnesota Lynx,Chicago Sky,Maya Caldwell,G,13,0-2,0-1,2-2,1.0,2.0,3.0,2.0,0.0,0.0,1.0,3.0,2.0,0.0,0.0,2.0,0.0,1.0,2.0,2.0,1.0,,2.0
+20260523_MIN_CHI,"Saturday, May 23, 2026",regular_season,Minnesota Lynx,Chicago Sky,Emese Hof,,6,1-1,0-0,0-0,1.0,1.0,2.0,0.0,0.0,0.0,2.0,3.0,2.0,-4.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 20260523_MIN_CHI,"Saturday, May 23, 2026",regular_season,Minnesota Lynx,Chicago Sky,Napheesa Collier,F,,,,,,,,,,,,,,,,,,,,,,,
 20260523_MIN_CHI,"Saturday, May 23, 2026",regular_season,Minnesota Lynx,Chicago Sky,Dorka Juhasz,F,,,,,,,,,,,,,,,,,,,,,,,
 20260523_MIN_CHI,"Saturday, May 23, 2026",regular_season,Minnesota Lynx,Chicago Sky,Anastasiia Olairi Kosu,F,,,,,,,,,,,,,,,,,,,,,,,
@@ -2671,8 +2671,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260616_LV_DAL,"Tuesday, June 16, 2026",regular_season,Dallas Wings,Las Vegas Aces,Alanna Smith,F,9,2-3,0-1,0-0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,4.0,-2.0,2.0,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
 20260616_LV_DAL,"Tuesday, June 16, 2026",regular_season,Dallas Wings,Las Vegas Aces,Maddy Siegrist,F,9,2-2,1-1,0-0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,2.0,5.0,6.0,2.0,2.0,1.0,1.0,0.0,0.0,1.5,0.0,0.0
 20260616_LV_DAL,"Tuesday, June 16, 2026",regular_season,Dallas Wings,Las Vegas Aces,Li Yueru,C,4,0-3,0-2,0-0,1.0,3.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,6.0,0.0,3.0,0.0,2.0,0.0,0.0,0.0,,999.0
-20260616_LV_DAL,"Tuesday, June 16, 2026",regular_season,Dallas Wings,Las Vegas Aces,Sug Sutton,,21,2-5,0-2,0-0,0.0,2.0,2.0,4.0,1.0,1.0,0.0,1.0,4.0,8.0,2.0,5.0,0.0,2.0,0.0,0.0,0.0,2.0,999.0
 20260616_LV_DAL,"Tuesday, June 16, 2026",regular_season,Dallas Wings,Las Vegas Aces,Aziaha James,G,12,4-5,0-0,2-3,2.0,2.0,4.0,1.0,2.0,0.0,0.0,0.0,10.0,8.0,4.0,5.0,0.0,0.0,2.0,3.0,0.4,0.25,999.0
+20260616_LV_DAL,"Tuesday, June 16, 2026",regular_season,Dallas Wings,Las Vegas Aces,Sug Sutton,,21,2-5,0-2,0-0,0.0,2.0,2.0,4.0,1.0,1.0,0.0,1.0,4.0,8.0,2.0,5.0,0.0,2.0,0.0,0.0,0.0,2.0,999.0
 20260616_POR_MIN,"Tuesday, June 16, 2026",regular_season,Portland Fire,Minnesota Lynx,Bridget Carleton,F,26,1-9,0-4,1-2,0.0,1.0,1.0,2.0,0.0,0.0,1.0,2.0,3.0,-31.0,1.0,9.0,0.0,4.0,1.0,2.0,0.1111111111111111,2.0,2.0
 20260616_POR_MIN,"Tuesday, June 16, 2026",regular_season,Portland Fire,Minnesota Lynx,Emily Engstler,F,20,4-7,1-1,0-0,1.0,1.0,2.0,3.0,2.0,1.0,3.0,0.0,9.0,-14.0,4.0,7.0,1.0,1.0,0.0,0.0,0.42857142857142855,0.75,1.0
 20260616_POR_MIN,"Tuesday, June 16, 2026",regular_season,Portland Fire,Minnesota Lynx,Megan DiLeo,C,17,4-10,1-2,0-0,1.0,2.0,3.0,0.0,1.0,0.0,0.0,2.0,9.0,-19.0,4.0,10.0,1.0,2.0,0.0,0.0,0.3,0.0,0.0
@@ -2803,8 +2803,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260618_DAL_GS,"Thursday, June 18, 2026",regular_season,Dallas Wings,Golden State Valkyries,Azzi Fudd,G,37,4-13,2-5,0-2,0.0,1.0,1.0,1.0,5.0,1.0,1.0,4.0,10.0,-14.0,4.0,13.0,2.0,5.0,0.0,2.0,0.46153846153846156,0.25,1.0
 20260618_DAL_GS,"Thursday, June 18, 2026",regular_season,Dallas Wings,Golden State Valkyries,Alanna Smith,F,16,2-4,1-3,0-0,0.0,3.0,3.0,0.0,0.0,1.0,0.0,1.0,5.0,5.0,2.0,4.0,1.0,3.0,0.0,0.0,0.75,0.0,0.0
 20260618_DAL_GS,"Thursday, June 18, 2026",regular_season,Dallas Wings,Golden State Valkyries,Maddy Siegrist,F,7,0-0,0-0,1-2,0.0,2.0,2.0,0.0,0.0,0.0,0.0,3.0,1.0,-2.0,0.0,0.0,0.0,0.0,1.0,2.0,,,0.0
-20260618_DAL_GS,"Thursday, June 18, 2026",regular_season,Dallas Wings,Golden State Valkyries,Sug Sutton,G,13,3-4,2-2,1-2,0.0,0.0,0.0,2.0,0.0,0.0,1.0,2.0,9.0,-2.0,3.0,4.0,2.0,2.0,1.0,2.0,1.75,0.6666666666666666,2.0
 20260618_DAL_GS,"Thursday, June 18, 2026",regular_season,Dallas Wings,Golden State Valkyries,Aziaha James,G,6,1-3,0-2,0-0,0.0,2.0,2.0,0.0,2.0,0.0,1.0,0.0,2.0,4.0,1.0,3.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+20260618_DAL_GS,"Thursday, June 18, 2026",regular_season,Dallas Wings,Golden State Valkyries,Sug Sutton,,13,3-4,2-2,1-2,0.0,0.0,0.0,2.0,0.0,0.0,1.0,2.0,9.0,-2.0,3.0,4.0,2.0,2.0,1.0,2.0,1.75,0.6666666666666666,2.0
 20260618_DAL_GS,"Thursday, June 18, 2026",regular_season,Dallas Wings,Golden State Valkyries,Alysha Clark,F,,,,,,,,,,,,,,,,,,,,,,,
 20260618_DAL_GS,"Thursday, June 18, 2026",regular_season,Dallas Wings,Golden State Valkyries,Li Yueru,C,,,,,,,,,,,,,,,,,,,,,,,
 20260618_DAL_GS,"Thursday, June 18, 2026",regular_season,Golden State Valkyries,Dallas Wings,Kayla Thornton,F,29,2-7,2-5,2-2,3.0,8.0,11.0,2.0,0.0,1.0,0.0,1.0,8.0,19.0,2.0,7.0,2.0,5.0,2.0,2.0,1.1428571428571428,1.0,999.0
@@ -3053,8 +3053,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260621_CHI_DAL,"Sunday, June 21, 2026",regular_season,Dallas Wings,Chicago Sky,Alanna Smith,F,5,1-1,1-1,0-0,0.0,0.0,0.0,0.0,2.0,0.0,1.0,2.0,3.0,-1.0,1.0,1.0,1.0,1.0,0.0,0.0,3.0,0.0,0.0
 20260621_CHI_DAL,"Sunday, June 21, 2026",regular_season,Dallas Wings,Chicago Sky,Maddy Siegrist,F,12,3-6,2-3,1-2,1.0,2.0,3.0,0.0,0.0,0.0,0.0,3.0,9.0,13.0,3.0,6.0,2.0,3.0,1.0,2.0,1.1666666666666667,0.0,0.0
 20260621_CHI_DAL,"Sunday, June 21, 2026",regular_season,Dallas Wings,Chicago Sky,Li Yueru,C,15,1-2,0-1,3-4,2.0,4.0,6.0,1.0,0.0,0.0,1.0,4.0,5.0,-5.0,1.0,2.0,0.0,1.0,3.0,4.0,1.5,1.0,1.0
-20260621_CHI_DAL,"Sunday, June 21, 2026",regular_season,Dallas Wings,Chicago Sky,Sug Sutton,G,13,2-3,0-0,0-0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,4.0,-5.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.5,999.0
 20260621_CHI_DAL,"Sunday, June 21, 2026",regular_season,Dallas Wings,Chicago Sky,Aziaha James,G,6,2-3,0-0,0-0,1.0,2.0,3.0,1.0,0.0,0.0,1.0,0.0,4.0,5.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.5,1.0
+20260621_CHI_DAL,"Sunday, June 21, 2026",regular_season,Dallas Wings,Chicago Sky,Sug Sutton,,13,2-3,0-0,0-0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,4.0,-5.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.5,999.0
 20260621_CHI_DAL,"Sunday, June 21, 2026",regular_season,Dallas Wings,Chicago Sky,Costanza Verona,G,,,,,,,,,,,,,,,,,,,,,,,
 20260621_GS_LV,"Sunday, June 21, 2026",regular_season,Golden State Valkyries,Las Vegas Aces,Kayla Thornton,F,19,1-4,0-2,0-0,3.0,2.0,5.0,0.0,0.0,0.0,1.0,4.0,2.0,-10.0,1.0,4.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
 20260621_GS_LV,"Sunday, June 21, 2026",regular_season,Golden State Valkyries,Las Vegas Aces,Gabby Williams,F,21,4-11,0-4,2-4,0.0,1.0,1.0,0.0,2.0,0.0,1.0,0.0,10.0,-23.0,4.0,11.0,0.0,4.0,2.0,4.0,0.18181818181818182,0.0,0.0
@@ -3211,7 +3211,7 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260623_DAL_SEA,"Tuesday, June 23, 2026",regular_season,Dallas Wings,Seattle Storm,Maddy Siegrist,F,13,3-5,1-2,0-0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,7.0,6.0,3.0,5.0,1.0,2.0,0.0,0.0,0.6,0.3333333333333333,999.0
 20260623_DAL_SEA,"Tuesday, June 23, 2026",regular_season,Dallas Wings,Seattle Storm,Li Yueru,C,18,4-6,2-4,0-0,3.0,0.0,3.0,2.0,0.0,0.0,0.0,2.0,10.0,10.0,4.0,6.0,2.0,4.0,0.0,0.0,1.0,0.5,999.0
 20260623_DAL_SEA,"Tuesday, June 23, 2026",regular_season,Dallas Wings,Seattle Storm,Aziaha James,G,24,7-11,1-1,3-5,1.0,5.0,6.0,6.0,2.0,0.0,0.0,4.0,18.0,10.0,7.0,11.0,1.0,1.0,3.0,5.0,0.5454545454545454,0.8571428571428571,999.0
-20260623_DAL_SEA,"Tuesday, June 23, 2026",regular_season,Dallas Wings,Seattle Storm,Sug Sutton,G,10,0-1,0-1,0-0,0.0,2.0,2.0,2.0,1.0,0.0,1.0,2.0,0.0,8.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,,2.0
+20260623_DAL_SEA,"Tuesday, June 23, 2026",regular_season,Dallas Wings,Seattle Storm,Sug Sutton,,10,0-1,0-1,0-0,0.0,2.0,2.0,2.0,1.0,0.0,1.0,2.0,0.0,8.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,,2.0
 20260623_DAL_SEA,"Tuesday, June 23, 2026",regular_season,Dallas Wings,Seattle Storm,Alysha Clark,F,,,,,,,,,,,,,,,,,,,,,,,
 20260623_DAL_SEA,"Tuesday, June 23, 2026",regular_season,Dallas Wings,Seattle Storm,Alanna Smith,F,,,,,,,,,,,,,,,,,,,,,,,
 20260623_DAL_SEA,"Tuesday, June 23, 2026",regular_season,Dallas Wings,Seattle Storm,Odyssey Sims,G,,,,,,,,,,,,,,,,,,,,,,,
@@ -3381,8 +3381,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260626_DAL_LV,"Friday, June 26, 2026",regular_season,Dallas Wings,Las Vegas Aces,Alysha Clark,F,8,0-1,0-1,0-0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,2.0,0.0,-3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,,0.0
 20260626_DAL_LV,"Friday, June 26, 2026",regular_season,Dallas Wings,Las Vegas Aces,Maddy Siegrist,F,12,1-3,0-2,0-0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,3.0,2.0,-3.0,1.0,3.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
 20260626_DAL_LV,"Friday, June 26, 2026",regular_season,Dallas Wings,Las Vegas Aces,Li Yueru,C,7,2-4,0-2,1-1,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,5.0,-7.0,2.0,4.0,0.0,2.0,1.0,1.0,0.25,0.5,999.0
-20260626_DAL_LV,"Friday, June 26, 2026",regular_season,Dallas Wings,Las Vegas Aces,Sug Sutton,,7,1-1,1-1,0-0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,3.0,-3.0,1.0,1.0,1.0,1.0,0.0,0.0,3.0,0.0,0.0
 20260626_DAL_LV,"Friday, June 26, 2026",regular_season,Dallas Wings,Las Vegas Aces,Aziaha James,G,13,3-5,0-2,2-2,0.0,1.0,1.0,3.0,1.0,1.0,3.0,2.0,8.0,4.0,3.0,5.0,0.0,2.0,2.0,2.0,0.4,1.0,1.0
+20260626_DAL_LV,"Friday, June 26, 2026",regular_season,Dallas Wings,Las Vegas Aces,Sug Sutton,,7,1-1,1-1,0-0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,3.0,-3.0,1.0,1.0,1.0,1.0,0.0,0.0,3.0,0.0,0.0
 20260626_DAL_LV,"Friday, June 26, 2026",regular_season,Las Vegas Aces,Dallas Wings,Stephanie Talbot,F,16,0-1,0-1,0-0,0.0,1.0,1.0,0.0,1.0,0.0,2.0,2.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,,0.0
 20260626_DAL_LV,"Friday, June 26, 2026",regular_season,Las Vegas Aces,Dallas Wings,NaLyssa Smith,F,30,1-4,0-1,2-4,2.0,9.0,11.0,0.0,1.0,1.0,1.0,2.0,4.0,12.0,1.0,4.0,0.0,1.0,2.0,4.0,0.5,0.0,0.0
 20260626_DAL_LV,"Friday, June 26, 2026",regular_season,Las Vegas Aces,Dallas Wings,A'ja Wilson,C,32,12-21,0-1,8-11,2.0,7.0,9.0,0.0,0.0,0.0,2.0,3.0,32.0,14.0,12.0,21.0,0.0,1.0,8.0,11.0,0.38095238095238093,0.0,0.0
@@ -3713,8 +3713,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260703_DAL_CON,"Friday, July 03, 2026",regular_season,Dallas Wings,Connecticut Sun,Maddy Siegrist,F,13,3-6,1-3,0-0,0.0,3.0,3.0,0.0,2.0,1.0,0.0,3.0,7.0,-9.0,3.0,6.0,1.0,3.0,0.0,0.0,0.5,0.0,0.0
 20260703_DAL_CON,"Friday, July 03, 2026",regular_season,Dallas Wings,Connecticut Sun,Li Yueru,C,10,1-1,1-1,2-2,0.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0,5.0,9.0,1.0,1.0,1.0,1.0,2.0,2.0,5.0,0.0,0.0
 20260703_DAL_CON,"Friday, July 03, 2026",regular_season,Dallas Wings,Connecticut Sun,Odyssey Sims,G,12,1-4,0-0,0-0,0.0,1.0,1.0,4.0,0.0,2.0,2.0,0.0,2.0,3.0,1.0,4.0,0.0,0.0,0.0,0.0,0.0,4.0,2.0
-20260703_DAL_CON,"Friday, July 03, 2026",regular_season,Dallas Wings,Connecticut Sun,Sug Sutton,G,2,0-1,0-1,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-4.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,,0.0
 20260703_DAL_CON,"Friday, July 03, 2026",regular_season,Dallas Wings,Connecticut Sun,Aziaha James,G,12,2-4,0-1,0-0,0.0,3.0,3.0,0.0,0.0,0.0,0.0,3.0,4.0,-5.0,2.0,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+20260703_DAL_CON,"Friday, July 03, 2026",regular_season,Dallas Wings,Connecticut Sun,Sug Sutton,,2,0-1,0-1,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-4.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,,0.0
 20260703_DAL_CON,"Friday, July 03, 2026",regular_season,Dallas Wings,Connecticut Sun,Alysha Clark,F,,,,,,,,,,,,,,,,,,,,,,,
 20260703_DAL_CON,"Friday, July 03, 2026",regular_season,Dallas Wings,Connecticut Sun,Haley Jones,G,,,,,,,,,,,,,,,,,,,,,,,
 20260703_DAL_CON,"Friday, July 03, 2026",regular_season,Dallas Wings,Connecticut Sun,Costanza Verona,G,,,,,,,,,,,,,,,,,,,,,,,
@@ -3855,8 +3855,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260705_DAL_TOR,"Sunday, July 05, 2026",regular_season,Dallas Wings,Toronto Tempo,Maddy Siegrist,F,8,0-1,0-0,2-2,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,-14.0,0.0,1.0,0.0,0.0,2.0,2.0,2.0,,0.0
 20260705_DAL_TOR,"Sunday, July 05, 2026",regular_season,Dallas Wings,Toronto Tempo,Li Yueru,C,4,0-0,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,-10.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 20260705_DAL_TOR,"Sunday, July 05, 2026",regular_season,Dallas Wings,Toronto Tempo,Odyssey Sims,G,8,1-2,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,2.0,-13.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-20260705_DAL_TOR,"Sunday, July 05, 2026",regular_season,Dallas Wings,Toronto Tempo,Sug Sutton,G,9,2-2,0-0,0-0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0,4.0,-5.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.5,1.0
 20260705_DAL_TOR,"Sunday, July 05, 2026",regular_season,Dallas Wings,Toronto Tempo,Aziaha James,G,10,1-4,0-0,1-1,1.0,3.0,4.0,0.0,0.0,0.0,1.0,0.0,3.0,-5.0,1.0,4.0,0.0,0.0,1.0,1.0,0.25,0.0,0.0
+20260705_DAL_TOR,"Sunday, July 05, 2026",regular_season,Dallas Wings,Toronto Tempo,Sug Sutton,,9,2-2,0-0,0-0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0,4.0,-5.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.5,1.0
 20260705_DAL_TOR,"Sunday, July 05, 2026",regular_season,Toronto Tempo,Dallas Wings,Isabelle Harrison,F,27,5-10,0-1,3-4,2.0,3.0,5.0,1.0,1.0,1.0,3.0,2.0,13.0,-13.0,5.0,10.0,0.0,1.0,3.0,4.0,0.3,0.2,0.333
 20260705_DAL_TOR,"Sunday, July 05, 2026",regular_season,Toronto Tempo,Dallas Wings,Maria Conde,F,29,1-10,1-3,0-0,4.0,6.0,10.0,3.0,0.0,0.0,3.0,0.0,3.0,-12.0,1.0,10.0,1.0,3.0,0.0,0.0,0.3,3.0,1.0
 20260705_DAL_TOR,"Sunday, July 05, 2026",regular_season,Toronto Tempo,Dallas Wings,Nyara Sabally,F,29,6-10,1-2,1-3,1.0,6.0,7.0,5.0,1.0,0.0,2.0,3.0,14.0,-13.0,6.0,10.0,1.0,2.0,1.0,3.0,0.4,0.8333333333333334,2.5
@@ -3974,9 +3974,9 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,Dallas Wings,New York Liberty,Alysha Clark,F,,,,,,,,,,,,,,,,,,,,,,,
 20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,Dallas Wings,New York Liberty,Maddy Siegrist,F,,,,,,,,,,,,,,,,,,,,,,,
 20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,Dallas Wings,New York Liberty,Li Yueru,C,,,,,,,,,,,,,,,,,,,,,,,
-20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,Dallas Wings,New York Liberty,Sug Sutton,,,,,,,,,,,,,,,,,,,,,,,,
 20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,Dallas Wings,New York Liberty,Haley Jones,G,,,,,,,,,,,,,,,,,,,,,,,
 20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,Dallas Wings,New York Liberty,Costanza Verona,G,,,,,,,,,,,,,,,,,,,,,,,
+20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,Dallas Wings,New York Liberty,Sug Sutton,,,,,,,,,,,,,,,,,,,,,,,,
 20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,New York Liberty,Dallas Wings,Breanna Stewart,F,33,10-16,0-3,9-11,2.0,7.0,9.0,4.0,1.0,0.0,2.0,4.0,29.0,-13.0,10.0,16.0,0.0,3.0,9.0,11.0,0.5625,0.4,2.0
 20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,New York Liberty,Dallas Wings,Jonquel Jones,C,32,6-11,3-6,2-2,1.0,11.0,12.0,2.0,0.0,2.0,4.0,4.0,17.0,-2.0,6.0,11.0,3.0,6.0,2.0,2.0,1.0,0.3333333333333333,0.5
 20260708_DAL_NY,"Wednesday, July 08, 2026",regular_season,New York Liberty,Dallas Wings,Rebekah Gardner,G,26,0-4,0-1,4-4,1.0,2.0,3.0,1.0,1.0,0.0,0.0,3.0,4.0,-3.0,0.0,4.0,0.0,1.0,4.0,4.0,1.0,,999.0
@@ -4196,7 +4196,7 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260710_DAL_TOR,"Friday, July 10, 2026",regular_season,Dallas Wings,Toronto Tempo,Odyssey Sims,G,12,3-9,2-6,0-0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,8.0,-3.0,3.0,9.0,2.0,6.0,0.0,0.0,0.6666666666666666,0.0,0.0
 20260710_DAL_TOR,"Friday, July 10, 2026",regular_season,Dallas Wings,Toronto Tempo,Aziaha James,G,4,0-1,0-0,0-0,2.0,0.0,2.0,1.0,0.0,0.0,0.0,1.0,0.0,-3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,999.0
 20260710_DAL_TOR,"Friday, July 10, 2026",regular_season,Dallas Wings,Toronto Tempo,Li Yueru,C,,,,,,,,,,,,,,,,,,,,,,,
-20260710_DAL_TOR,"Friday, July 10, 2026",regular_season,Dallas Wings,Toronto Tempo,Sug Sutton,G,,,,,,,,,,,,,,,,,,,,,,,
+20260710_DAL_TOR,"Friday, July 10, 2026",regular_season,Dallas Wings,Toronto Tempo,Sug Sutton,,,,,,,,,,,,,,,,,,,,,,,,
 20260710_DAL_TOR,"Friday, July 10, 2026",regular_season,Toronto Tempo,Dallas Wings,Isabelle Harrison,F,26,8-10,2-3,0-2,3.0,5.0,8.0,1.0,0.0,1.0,1.0,2.0,18.0,-13.0,8.0,10.0,2.0,3.0,0.0,2.0,0.6,0.125,1.0
 20260710_DAL_TOR,"Friday, July 10, 2026",regular_season,Toronto Tempo,Dallas Wings,Maria Conde,F,35,5-9,2-4,0-0,0.0,3.0,3.0,9.0,0.0,0.0,3.0,2.0,12.0,-18.0,5.0,9.0,2.0,4.0,0.0,0.0,0.6666666666666666,1.8,3.0
 20260710_DAL_TOR,"Friday, July 10, 2026",regular_season,Toronto Tempo,Dallas Wings,Laura Juskaite,F,36,10-16,3-6,2-2,0.0,3.0,3.0,3.0,1.0,1.0,0.0,3.0,25.0,-9.0,10.0,16.0,3.0,6.0,2.0,2.0,0.6875,0.3,999.0
@@ -4371,8 +4371,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260712_CHI_DAL,"Sunday, July 12, 2026",regular_season,Dallas Wings,Chicago Sky,Maddy Siegrist,F,9,2-2,1-1,0-0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,5.0,-1.0,2.0,2.0,1.0,1.0,0.0,0.0,1.5,0.5,999.0
 20260712_CHI_DAL,"Sunday, July 12, 2026",regular_season,Dallas Wings,Chicago Sky,Li Yueru,C,23,4-6,1-3,1-1,2.0,8.0,10.0,0.0,1.0,1.0,0.0,1.0,10.0,17.0,4.0,6.0,1.0,3.0,1.0,1.0,0.6666666666666666,0.0,0.0
 20260712_CHI_DAL,"Sunday, July 12, 2026",regular_season,Dallas Wings,Chicago Sky,Odyssey Sims,G,6,1-2,1-2,0-0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0,3.0,-5.0,1.0,2.0,1.0,2.0,0.0,0.0,1.5,1.0,1.0
-20260712_CHI_DAL,"Sunday, July 12, 2026",regular_season,Dallas Wings,Chicago Sky,Sug Sutton,G,2,0-0,0-0,0-0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,,,1.0
 20260712_CHI_DAL,"Sunday, July 12, 2026",regular_season,Dallas Wings,Chicago Sky,Aziaha James,G,6,0-3,0-1,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.0,0.0,3.0,0.0,1.0,0.0,0.0,0.0,,0.0
+20260712_CHI_DAL,"Sunday, July 12, 2026",regular_season,Dallas Wings,Chicago Sky,Sug Sutton,,2,0-0,0-0,0-0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,,,1.0
 20260713_IND_LV,"Monday, July 13, 2026",regular_season,Indiana Fever,Las Vegas Aces,Monique Billings,F,25,3-6,1-1,3-3,2.0,3.0,5.0,0.0,0.0,0.0,1.0,1.0,10.0,9.0,3.0,6.0,1.0,1.0,3.0,3.0,1.0,0.0,0.0
 20260713_IND_LV,"Monday, July 13, 2026",regular_season,Indiana Fever,Las Vegas Aces,Aliyah Boston,C,29,9-14,1-3,0-0,1.0,10.0,11.0,4.0,3.0,1.0,1.0,2.0,19.0,16.0,9.0,14.0,1.0,3.0,0.0,0.0,0.21428571428571427,0.4444444444444444,4.0
 20260713_IND_LV,"Monday, July 13, 2026",regular_season,Indiana Fever,Las Vegas Aces,Kelsey Mitchell,G,30,8-16,3-8,8-8,0.0,3.0,3.0,3.0,2.0,0.0,2.0,1.0,27.0,19.0,8.0,16.0,3.0,8.0,8.0,8.0,1.0625,0.375,1.5
@@ -4786,7 +4786,7 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260719_LA_DAL,"Sunday, July 19, 2026",regular_season,Dallas Wings,Los Angeles Sparks,Li Yueru,C,13,1-1,0-0,2-3,1.0,3.0,4.0,0.0,0.0,2.0,1.0,2.0,4.0,7.0,1.0,1.0,0.0,0.0,2.0,3.0,2.0,0.0,0.0
 20260719_LA_DAL,"Sunday, July 19, 2026",regular_season,Dallas Wings,Los Angeles Sparks,Odyssey Sims,G,17,3-8,0-2,1-1,0.0,0.0,0.0,6.0,1.0,0.0,1.0,1.0,7.0,9.0,3.0,8.0,0.0,2.0,1.0,1.0,0.125,2.0,6.0
 20260719_LA_DAL,"Sunday, July 19, 2026",regular_season,Dallas Wings,Los Angeles Sparks,Aziaha James,G,7,2-4,0-1,1-2,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,5.0,2.0,2.0,4.0,0.0,1.0,1.0,2.0,0.25,0.0,0.0
-20260719_LA_DAL,"Sunday, July 19, 2026",regular_season,Dallas Wings,Los Angeles Sparks,Sug Sutton,G,,,,,,,,,,,,,,,,,,,,,,,
+20260719_LA_DAL,"Sunday, July 19, 2026",regular_season,Dallas Wings,Los Angeles Sparks,Sug Sutton,,,,,,,,,,,,,,,,,,,,,,,,
 20260719_CHI_ATL,"Sunday, July 19, 2026",regular_season,Chicago Sky,Atlanta Dream,Azura Stevens,F,30,8-12,2-4,2-3,1.0,8.0,9.0,1.0,1.0,0.0,3.0,2.0,20.0,7.0,8.0,12.0,2.0,4.0,2.0,3.0,0.6666666666666666,0.125,0.333
 20260719_CHI_ATL,"Sunday, July 19, 2026",regular_season,Chicago Sky,Atlanta Dream,Kamilla Cardoso,C,24,6-9,0-0,3-5,1.0,3.0,4.0,2.0,2.0,1.0,1.0,3.0,15.0,8.0,6.0,9.0,0.0,0.0,3.0,5.0,0.3333333333333333,0.3333333333333333,2.0
 20260719_CHI_ATL,"Sunday, July 19, 2026",regular_season,Chicago Sky,Atlanta Dream,Courtney Vandersloot,G,21,4-7,0-1,3-3,0.0,1.0,1.0,6.0,2.0,1.0,1.0,3.0,11.0,2.0,4.0,7.0,0.0,1.0,3.0,3.0,0.42857142857142855,1.5,6.0
@@ -4879,8 +4879,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260721_NY_DAL,"Tuesday, July 21, 2026",regular_season,Dallas Wings,New York Liberty,Alysha Clark,F,4,0-1,0-0,0-0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,999.0
 20260721_NY_DAL,"Tuesday, July 21, 2026",regular_season,Dallas Wings,New York Liberty,Maddy Siegrist,F,11,5-7,3-3,0-0,1.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0,13.0,2.0,5.0,7.0,3.0,3.0,0.0,0.0,1.2857142857142858,0.0,0.0
 20260721_NY_DAL,"Tuesday, July 21, 2026",regular_season,Dallas Wings,New York Liberty,Li Yueru,C,16,3-4,1-2,0-2,0.0,0.0,0.0,1.0,0.0,0.0,1.0,5.0,7.0,4.0,3.0,4.0,1.0,2.0,0.0,2.0,0.75,0.3333333333333333,1.0
-20260721_NY_DAL,"Tuesday, July 21, 2026",regular_season,Dallas Wings,New York Liberty,Sug Sutton,G,22,1-5,0-3,0-0,0.0,1.0,1.0,7.0,0.0,0.0,0.0,0.0,2.0,-7.0,1.0,5.0,0.0,3.0,0.0,0.0,0.0,7.0,999.0
 20260721_NY_DAL,"Tuesday, July 21, 2026",regular_season,Dallas Wings,New York Liberty,Aziaha James,G,8,1-3,0-0,2-2,1.0,1.0,2.0,1.0,0.0,2.0,1.0,2.0,4.0,2.0,1.0,3.0,0.0,0.0,2.0,2.0,0.6666666666666666,1.0,1.0
+20260721_NY_DAL,"Tuesday, July 21, 2026",regular_season,Dallas Wings,New York Liberty,Sug Sutton,,22,1-5,0-3,0-0,0.0,1.0,1.0,7.0,0.0,0.0,0.0,0.0,2.0,-7.0,1.0,5.0,0.0,3.0,0.0,0.0,0.0,7.0,999.0
 20260721_NY_DAL,"Tuesday, July 21, 2026",regular_season,Dallas Wings,New York Liberty,Haley Jones,G,,,,,,,,,,,,,,,,,,,,,,,
 20260721_NY_DAL,"Tuesday, July 21, 2026",regular_season,Dallas Wings,New York Liberty,Costanza Verona,G,,,,,,,,,,,,,,,,,,,,,,,
 20260721_WSH_GS,"Tuesday, July 21, 2026",regular_season,Washington Mystics,Golden State Valkyries,Michaela Onyenwere,F,31,4-10,3-7,1-2,0.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,12.0,14.0,4.0,10.0,3.0,7.0,1.0,2.0,1.0,0.25,1.0
@@ -5344,8 +5344,8 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260731_DAL_WSH,"Friday, July 31, 2026",regular_season,Dallas Wings,Washington Mystics,Maddy Siegrist,F,9,2-6,0-3,0-0,2.0,0.0,2.0,2.0,0.0,1.0,0.0,1.0,4.0,2.0,2.0,6.0,0.0,3.0,0.0,0.0,0.0,1.0,999.0
 20260731_DAL_WSH,"Friday, July 31, 2026",regular_season,Dallas Wings,Washington Mystics,Li Yueru,C,15,0-2,0-1,0-0,0.0,3.0,3.0,2.0,0.0,0.0,0.0,4.0,0.0,-3.0,0.0,2.0,0.0,1.0,0.0,0.0,0.0,,999.0
 20260731_DAL_WSH,"Friday, July 31, 2026",regular_season,Dallas Wings,Washington Mystics,Odyssey Sims,G,7,0-3,0-1,0-0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,-1.0,0.0,3.0,0.0,1.0,0.0,0.0,0.0,,0.0
-20260731_DAL_WSH,"Friday, July 31, 2026",regular_season,Dallas Wings,Washington Mystics,Sug Sutton,,6,0-1,0-1,0-0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,,999.0
 20260731_DAL_WSH,"Friday, July 31, 2026",regular_season,Dallas Wings,Washington Mystics,Aziaha James,G,3,0-1,0-1,1-2,0.0,1.0,1.0,1.0,0.0,0.0,1.0,2.0,1.0,-1.0,0.0,1.0,0.0,1.0,1.0,2.0,1.0,,1.0
+20260731_DAL_WSH,"Friday, July 31, 2026",regular_season,Dallas Wings,Washington Mystics,Sug Sutton,,6,0-1,0-1,0-0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,,999.0
 20260731_DAL_WSH,"Friday, July 31, 2026",regular_season,Dallas Wings,Washington Mystics,Haley Jones,G,,,,,,,,,,,,,,,,,,,,,,,
 20260731_DAL_WSH,"Friday, July 31, 2026",regular_season,Dallas Wings,Washington Mystics,Costanza Verona,G,,,,,,,,,,,,,,,,,,,,,,,
 20260731_DAL_WSH,"Friday, July 31, 2026",regular_season,Washington Mystics,Dallas Wings,Michaela Onyenwere,F,30,2-5,1-4,1-2,1.0,3.0,4.0,2.0,0.0,0.0,2.0,2.0,6.0,13.0,2.0,5.0,1.0,4.0,1.0,2.0,0.8,1.0,1.0
@@ -5682,9 +5682,9 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Dallas Wings,Washington Mystics,Aziaha James,G,5,1-1,1-1,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,3.0,0.0,0.0
 20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Dallas Wings,Washington Mystics,Alysha Clark,F,,,,,,,,,,,,,,,,,,,,,,,
 20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Dallas Wings,Washington Mystics,Maddy Siegrist,F,,,,,,,,,,,,,,,,,,,,,,,
-20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Dallas Wings,Washington Mystics,Sug Sutton,G,,,,,,,,,,,,,,,,,,,,,,,
 20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Dallas Wings,Washington Mystics,Haley Jones,G,,,,,,,,,,,,,,,,,,,,,,,
 20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Dallas Wings,Washington Mystics,Costanza Verona,G,,,,,,,,,,,,,,,,,,,,,,,
+20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Dallas Wings,Washington Mystics,Sug Sutton,,,,,,,,,,,,,,,,,,,,,,,,
 20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Washington Mystics,Dallas Wings,Michaela Onyenwere,F,19,4-8,2-4,0-0,2.0,0.0,2.0,1.0,1.0,0.0,2.0,6.0,10.0,21.0,4.0,8.0,2.0,4.0,0.0,0.0,0.75,0.25,0.5
 20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Washington Mystics,Dallas Wings,Kiki Iriafen,F,25,4-7,0-0,3-3,2.0,4.0,6.0,3.0,1.0,0.0,3.0,4.0,11.0,6.0,4.0,7.0,0.0,0.0,3.0,3.0,0.42857142857142855,0.75,1.0
 20260805_DAL_WSH,"Wednesday, August 05, 2026",regular_season,Washington Mystics,Dallas Wings,Shakira Austin,C,36,9-15,1-2,8-9,2.0,11.0,13.0,2.0,0.0,1.0,2.0,2.0,27.0,7.0,9.0,15.0,1.0,2.0,8.0,9.0,0.7333333333333333,0.2222222222222222,1.0
@@ -5871,7 +5871,7 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260808_GS_DAL,"Saturday, August 08, 2026",regular_season,Dallas Wings,Golden State Valkyries,Awak Kuier,F,9,1-1,1-1,1-2,0.0,1.0,1.0,0.0,0.0,2.0,2.0,1.0,4.0,2.0,1.0,1.0,1.0,1.0,1.0,2.0,4.0,0.0,0.0
 20260808_GS_DAL,"Saturday, August 08, 2026",regular_season,Dallas Wings,Golden State Valkyries,Li Yueru,C,8,2-3,0-0,3-3,2.0,1.0,3.0,0.0,0.0,0.0,1.0,2.0,7.0,-2.0,2.0,3.0,0.0,0.0,3.0,3.0,1.0,0.0,0.0
 20260808_GS_DAL,"Saturday, August 08, 2026",regular_season,Dallas Wings,Golden State Valkyries,Odyssey Sims,G,25,0-4,0-1,3-4,0.0,2.0,2.0,4.0,0.0,0.0,0.0,2.0,3.0,-1.0,0.0,4.0,0.0,1.0,3.0,4.0,0.75,,999.0
-20260808_GS_DAL,"Saturday, August 08, 2026",regular_season,Dallas Wings,Golden State Valkyries,Sug Sutton,G,8,2-3,1-1,0-0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,5.0,-6.0,2.0,3.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0
+20260808_GS_DAL,"Saturday, August 08, 2026",regular_season,Dallas Wings,Golden State Valkyries,Sug Sutton,,8,2-3,1-1,0-0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,2.0,5.0,-6.0,2.0,3.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0
 20260808_LV_MIN,"Saturday, August 08, 2026",regular_season,Las Vegas Aces,Minnesota Lynx,Stephanie Talbot,F,10,1-2,0-1,0-0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,1.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
 20260808_LV_MIN,"Saturday, August 08, 2026",regular_season,Las Vegas Aces,Minnesota Lynx,NaLyssa Smith,F,24,5-8,0-0,4-4,5.0,6.0,11.0,4.0,0.0,1.0,1.0,3.0,14.0,-2.0,5.0,8.0,0.0,0.0,4.0,4.0,0.5,0.8,4.0
 20260808_LV_MIN,"Saturday, August 08, 2026",regular_season,Las Vegas Aces,Minnesota Lynx,A'ja Wilson,C,33,5-17,1-3,5-6,4.0,4.0,8.0,1.0,1.0,2.0,5.0,2.0,16.0,-11.0,5.0,17.0,1.0,3.0,5.0,6.0,0.47058823529411764,0.2,0.2
@@ -5995,9 +5995,9 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Dallas Wings,Minnesota Lynx,Maddy Siegrist,F,6,2-3,1-1,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,5.0,6.0,2.0,3.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0
 20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Dallas Wings,Minnesota Lynx,Awak Kuier,F,19,2-6,0-4,0-0,1.0,6.0,7.0,1.0,0.0,0.0,1.0,0.0,4.0,-1.0,2.0,6.0,0.0,4.0,0.0,0.0,0.0,0.5,1.0
 20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Dallas Wings,Minnesota Lynx,Li Yueru,C,27,1-3,0-1,2-2,2.0,4.0,6.0,0.0,0.0,0.0,0.0,0.0,4.0,-8.0,1.0,3.0,0.0,1.0,2.0,2.0,0.6666666666666666,0.0,0.0
-20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Dallas Wings,Minnesota Lynx,Sug Sutton,G,9,1-1,0-0,0-0,0.0,0.0,0.0,4.0,0.0,0.0,1.0,0.0,2.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0
 20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Dallas Wings,Minnesota Lynx,Aziaha James,G,15,7-10,1-1,4-5,1.0,5.0,6.0,2.0,0.0,0.0,2.0,1.0,19.0,8.0,7.0,10.0,1.0,1.0,4.0,5.0,0.7,0.2857142857142857,1.0
 20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Dallas Wings,Minnesota Lynx,Haley Jones,G,2,0-0,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
+20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Dallas Wings,Minnesota Lynx,Sug Sutton,,9,1-1,0-0,0-0,0.0,0.0,0.0,4.0,0.0,0.0,1.0,0.0,2.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0
 20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Dallas Wings,Minnesota Lynx,Alysha Clark,F,,,,,,,,,,,,,,,,,,,,,,,
 20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Dallas Wings,Minnesota Lynx,Azzi Fudd,G,,,,,,,,,,,,,,,,,,,,,,,
 20260809_DAL_MIN,"Sunday, August 09, 2026",regular_season,Minnesota Lynx,Dallas Wings,Natasha Howard,F,24,6-9,0-0,0-0,2.0,2.0,4.0,3.0,2.0,2.0,1.0,5.0,12.0,12.0,6.0,9.0,0.0,0.0,0.0,0.0,0.0,0.5,3.0
@@ -6173,7 +6173,7 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260813_TOR_DAL,"Thursday, August 13, 2026",regular_season,Dallas Wings,Toronto Tempo,Maddy Siegrist,F,13,3-6,1-2,0-0,2.0,2.0,4.0,3.0,1.0,2.0,0.0,3.0,7.0,-8.0,3.0,6.0,1.0,2.0,0.0,0.0,0.5,1.0,999.0
 20260813_TOR_DAL,"Thursday, August 13, 2026",regular_season,Dallas Wings,Toronto Tempo,Aziaha James,G,12,1-5,0-2,0-0,0.0,3.0,3.0,1.0,0.0,1.0,0.0,4.0,2.0,2.0,1.0,5.0,0.0,2.0,0.0,0.0,0.0,1.0,999.0
 20260813_TOR_DAL,"Thursday, August 13, 2026",regular_season,Dallas Wings,Toronto Tempo,Li Yueru,C,,,,,,,,,,,,,,,,,,,,,,,
-20260813_TOR_DAL,"Thursday, August 13, 2026",regular_season,Dallas Wings,Toronto Tempo,Sug Sutton,G,,,,,,,,,,,,,,,,,,,,,,,
+20260813_TOR_DAL,"Thursday, August 13, 2026",regular_season,Dallas Wings,Toronto Tempo,Sug Sutton,,,,,,,,,,,,,,,,,,,,,,,,
 20260813_CHI_GS,"Thursday, August 13, 2026",regular_season,Chicago Sky,Golden State Valkyries,Azura Stevens,F,17,2-4,0-2,0-0,0.0,3.0,3.0,1.0,0.0,0.0,3.0,0.0,4.0,-6.0,2.0,4.0,0.0,2.0,0.0,0.0,0.0,0.5,0.333
 20260813_CHI_GS,"Thursday, August 13, 2026",regular_season,Chicago Sky,Golden State Valkyries,Kamilla Cardoso,C,22,7-13,0-0,6-8,3.0,3.0,6.0,1.0,1.0,1.0,0.0,4.0,20.0,-6.0,7.0,13.0,0.0,0.0,6.0,8.0,0.46153846153846156,0.14285714285714285,999.0
 20260813_CHI_GS,"Thursday, August 13, 2026",regular_season,Chicago Sky,Golden State Valkyries,Courtney Vandersloot,G,15,3-7,0-2,0-0,0.0,3.0,3.0,4.0,0.0,0.0,2.0,0.0,6.0,-7.0,3.0,7.0,0.0,2.0,0.0,0.0,0.0,1.3333333333333333,2.0
@@ -7442,10 +7442,10 @@ game_id,date,season_phase,team,opponent,player,position,min,fg,3pt,ft,oreb,dreb,
 20260831_CON_DAL,"Monday, August 31, 2026",regular_season,Dallas Wings,Connecticut Sun,Maddy Siegrist,F,16,5-7,1-2,0-0,0.0,2.0,2.0,1.0,0.0,0.0,0.0,3.0,11.0,15.0,5.0,7.0,1.0,2.0,0.0,0.0,0.42857142857142855,0.2,999.0
 20260831_CON_DAL,"Monday, August 31, 2026",regular_season,Dallas Wings,Connecticut Sun,Li Yueru,C,13,0-1,0-0,3-4,0.0,2.0,2.0,1.0,0.0,2.0,3.0,2.0,3.0,4.0,0.0,1.0,0.0,0.0,3.0,4.0,3.0,,0.333
 20260831_CON_DAL,"Monday, August 31, 2026",regular_season,Dallas Wings,Connecticut Sun,Odyssey Sims,G,3,0-0,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-3.0,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-20260831_CON_DAL,"Monday, August 31, 2026",regular_season,Dallas Wings,Connecticut Sun,Sug Sutton,,11,1-3,0-1,0-0,0.0,3.0,3.0,1.0,0.0,0.0,0.0,2.0,2.0,2.0,1.0,3.0,0.0,1.0,0.0,0.0,0.0,1.0,999.0
 20260831_CON_DAL,"Monday, August 31, 2026",regular_season,Dallas Wings,Connecticut Sun,Christyn Williams,G,5,0-2,0-1,1-2,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,-2.0,0.0,2.0,0.0,1.0,1.0,2.0,0.5,,0.0
 20260831_CON_DAL,"Monday, August 31, 2026",regular_season,Dallas Wings,Connecticut Sun,Aziaha James,G,13,4-7,1-1,0-0,1.0,1.0,2.0,2.0,3.0,0.0,1.0,1.0,9.0,13.0,4.0,7.0,1.0,1.0,0.0,0.0,0.42857142857142855,0.5,2.0
 20260831_CON_DAL,"Monday, August 31, 2026",regular_season,Dallas Wings,Connecticut Sun,Haley Jones,G,7,1-3,0-0,0-0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+20260831_CON_DAL,"Monday, August 31, 2026",regular_season,Dallas Wings,Connecticut Sun,Sug Sutton,,11,1-3,0-1,0-0,0.0,3.0,3.0,1.0,0.0,0.0,0.0,2.0,2.0,2.0,1.0,3.0,0.0,1.0,0.0,0.0,0.0,1.0,999.0
 20260917_CON_ATL,"Thursday, September 17, 2026",regular_season,Connecticut Sun,Atlanta Dream,Aaliyah Edwards,F,16,3-8,0-0,1-2,1.0,3.0,4.0,1.0,0.0,0.0,1.0,4.0,7.0,-27.0,3.0,8.0,0.0,0.0,1.0,2.0,0.125,0.3333333333333333,1.0
 20260917_CON_ATL,"Thursday, September 17, 2026",regular_season,Connecticut Sun,Atlanta Dream,Olivia Nelson-Ododa,C,16,5-6,0-0,3-3,0.0,4.0,4.0,2.0,0.0,0.0,1.0,1.0,13.0,-10.0,5.0,6.0,0.0,0.0,3.0,3.0,0.5,0.4,2.0
 20260917_CON_ATL,"Thursday, September 17, 2026",regular_season,Connecticut Sun,Atlanta Dream,Saniya Rivers,G,34,3-14,0-4,3-4,0.0,9.0,9.0,1.0,1.0,3.0,2.0,1.0,9.0,-30.0,3.0,14.0,0.0,4.0,3.0,4.0,0.21428571428571427,0.3333333333333333,0.5
